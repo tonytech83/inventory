@@ -27,7 +27,7 @@ psycopg2==2.9.13
 python-crontab==3.4.0
 python-dateutil==4.0.0
 python-decouple==3.8
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 pytz==2026.5
 redis==8.2.1
 requests==2.34.2
